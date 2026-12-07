@@ -4,30 +4,39 @@ This file is the single source of truth for your onboarding answers and current 
 
 ## Team
 
-- Team name:
-- Repository link:
-- Project name:
+- Team name: Candle Crew
+- Repository link: https://github.com/cjcatanguii/fin1209-team-project
+- Project name: TrendLens
 
 ## Members and roles
 
 | Member | Primary role | Secondary role (if any) |
-|---|---|---|
-| | | |
-| | | |
-| | | |
+|Buencamino|Coder (Program)||
+|Bustria|Coder (Program) | |
+|Catangui|Coder (Program) | |
+|Daradal|Coder (Program) | |
+|Tagumpay|Coder (Program)r | |
+|Pelagio|Coder (UI) | |
+|Reyes|Coder (UI) | |
+|Sorreda|Coder (UI) | |
+|Casimo|Coder (UI) | |
+|Diaz| |Coder (UI) |
+|Hernandez|Presenters/Editor | |
+|Fesarillo|Presenters/Editor | |
+|Yamamoto|Presenters/Editor | |
 
 Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentation, PR reviewer/QA.
 
 ## Idea
 
-- One-sentence summary:
-- What the program calls (buy/sell signal, price target, ranking, portfolio choice):
-- What counts as a "win":
+- One-sentence summary: An educational AAPL momentum system using free historical stock data.
+- What the program calls (buy/sell signal, price target, ranking, portfolio choice): Buy/sell signals for a futures-style simulation, with stop-loss and take-profit rules.
+- What counts as a "win":  A simulated gain in capital.
 
 ## Data
 
-- Stocks tracked:
-- Data source:
+- Stocks tracked: AAPL
+- Data source: Yahoo Finance via yfinance.
 
 ## Current checkpoint
 
@@ -36,7 +45,7 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 
 ## Onboarding status
 
-- [ ] Repository link confirmed (public, accessible to all members)
+- [ ] Repository link confirmed (public, accessible to all members): 
 - [ ] Team and project named
 - [ ] Members and roles assigned
 - [ ] Idea chosen
@@ -49,20 +58,3 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 - [ ] Branch protection set on main
 - [ ] Task board set up
 - [ ] First pull request opened
-
-## Onboarding answers
-
-- Team name: fin1209-team-project
-- Project name: fin1209-team-project
-- Repository: https://github.com/cjcatanguii/fin1209-team-project
-- Repository access: Public; all team members can access it.
-- Program coders: Catangui, Buencamino, Daradal, Bustria, Tagumpay.
-- UI design coders: Pelagio, Reyes, Sorreda, Casimo, Diaz.
-- Presenters/editors: Hernandez, Fesarillo, Yamamoto.
-- Project idea: An educational AAPL momentum system using free historical stock data.
-- Program output: Buy/sell signals for a futures-style simulation, with stop-loss and take-profit rules.
-- Win condition: A simulated gain in capital.
-- Data source: Yahoo Finance via yfinance.
-- Test scope: Simulate using AAPL stock prices; results do not represent actual futures-contract performance.
-- PR reviewer and QA: Not assigned yet.
-- Disclaimer: Educational project; not financial advice.
