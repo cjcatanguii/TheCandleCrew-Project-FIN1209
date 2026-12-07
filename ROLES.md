@@ -6,9 +6,9 @@ List every member and their role. See `docs/roles.md` for the suggested role lis
 |---|---|---|
 |Buencamino|Coder (Program)|Reviewer/Approver|
 |Bustria|Coder (Program) |Reviewer/Approver|
-|Catangui|Coder (Program) |Reviewer/Approver/Manages Pull Requests|
+|Catangui|Coder (Program) |Reviewer/Approver|
 |Daradal|Coder (Program) |Coder/Strategist|
-|Tagumpay|Coder (Program)r |Reviewer/Approver|
+|Tagumpay|Coder (Program)|Reviewer/Approver|
 |Pelagio|Coder (UI) |~|
 |Reyes|Coder (UI) |~|
 |Sorreda|Coder (UI) |~|
