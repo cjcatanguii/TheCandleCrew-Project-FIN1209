@@ -46,12 +46,12 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 
 ## Onboarding status
 
-- [ ] Repository link confirmed (public, accessible to all members): 
-- [ ] Team and project named
-- [ ] Members and roles assigned
-- [ ] Idea chosen
-- [ ] "What counts as a win" decided
-- [ ] Stocks and data source chosen
+- [x] Repository link confirmed (public, accessible to all members): 
+- [x] Team and project named
+- [x] Members and roles assigned
+- [x] Idea chosen
+- [x] "What counts as a win" decided
+- [x] Stocks and data source chosen
 - [ ] Starter files (TEAM.md, STRATEGY.md, ROLES.md, RESULTS.md) copied to the root of the team repo, not a subfolder
 - [ ] docs/ copied into team repo
 - [ ] Skills copied into team repo
