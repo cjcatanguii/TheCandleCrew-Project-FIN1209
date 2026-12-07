@@ -12,19 +12,19 @@ This file is the single source of truth for your onboarding answers and current 
 
 | Member | Primary role | Secondary role (if any) |
 |---|---|---|
-|Buencamino|Coder (Program)||
-|Bustria|Coder (Program) | |
-|Catangui|Coder (Program) | |
-|Daradal|Coder (Program) | |
-|Tagumpay|Coder (Program)r | |
-|Pelagio|Coder (UI) | |
-|Reyes|Coder (UI) | |
-|Sorreda|Coder (UI) | |
-|Casimo|Coder (UI) | |
-|Diaz| |Coder (UI) |
-|Hernandez|Presenters/Editor | |
-|Fesarillo|Presenters/Editor | |
-|Yamamoto|Presenters/Editor | |
+|Buencamino|Coder (Program)|~|
+|Bustria|Coder (Program) |~|
+|Catangui|Coder (Program) |~|
+|Daradal|Coder (Program) |~|
+|Tagumpay|Coder (Program)r |~|
+|Pelagio|Coder (UI) |~|
+|Reyes|Coder (UI) |~|
+|Sorreda|Coder (UI) |~|
+|Casimo|Coder (UI) |~|
+|Diaz|Coder (UI) |~|
+|Hernandez|Presenters/Editor |~|
+|Fesarillo|Presenters/Editor |~|
+|Yamamoto|Presenters/Editor |~|
 
 Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentation, PR reviewer/QA.
 
