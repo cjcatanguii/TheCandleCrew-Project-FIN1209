@@ -11,6 +11,7 @@ This file is the single source of truth for your onboarding answers and current 
 ## Members and roles
 
 | Member | Primary role | Secondary role (if any) |
+|---|---|---|
 |Buencamino|Coder (Program)||
 |Bustria|Coder (Program) | |
 |Catangui|Coder (Program) | |
