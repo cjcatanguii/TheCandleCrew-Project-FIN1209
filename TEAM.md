@@ -12,11 +12,11 @@ This file is the single source of truth for your onboarding answers and current 
 
 | Member | Primary role | Secondary role (if any) |
 |---|---|---|
-|Buencamino|Coder (Program)|~|
-|Bustria|Coder (Program) |~|
-|Catangui|Coder (Program) |~|
+|Buencamino|Coder (Program)|Reviewer/Approver|
+|Bustria|Coder (Program) |Reviewer/Approver|
+|Catangui|Coder (Program) |Reviewer/Approver|
 |Daradal|Coder (Program) |~|
-|Tagumpay|Coder (Program)r |~|
+|Tagumpay|Coder (Program)|Reviewer/Approver|
 |Pelagio|Coder (UI) |~|
 |Reyes|Coder (UI) |~|
 |Sorreda|Coder (UI) |~|
