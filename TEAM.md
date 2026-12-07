@@ -42,7 +42,7 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 ## Current checkpoint
 
 - Last completed checkpoint (see `docs/checkpoints.md`):
-- Next step:
+- Next step: 
 
 ## Onboarding status
 
@@ -52,10 +52,10 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 - [x] Idea chosen
 - [x] "What counts as a win" decided
 - [x] Stocks and data source chosen
-- [ ] Starter files (TEAM.md, STRATEGY.md, ROLES.md, RESULTS.md) copied to the root of the team repo, not a subfolder
-- [ ] docs/ copied into team repo
-- [ ] Skills copied into team repo
-- [ ] First commit made on main (README with the disclaimer line)
-- [ ] Branch protection set on main
-- [ ] Task board set up
-- [ ] First pull request opened
+- [x] Starter files (TEAM.md, STRATEGY.md, ROLES.md, RESULTS.md) copied to the root of the team repo, not a subfolder
+- [x] docs/ copied into team repo
+- [x] Skills copied into team repo
+- [x] First commit made on main (README with the disclaimer line)
+- [x] Branch protection set on main
+- [x] Task board set up
+- [x] First pull request opened
