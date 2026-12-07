@@ -1,6 +1,6 @@
 # Roles
 
-List every member and keep assignments aligned with actual work, pull requests, and the final five-minute video. The four coder specializations and PR reviewer/QA owner have not yet been confirmed by the team.
+List every member and keep assignments aligned with actual work, pull requests, and the final five-minute video. Coder specializations and the PR reviewer/QA owner have not yet been confirmed by the team.
 
 | Member | Role(s) | Main contributions so far |
 |---|---|---|
@@ -9,6 +9,9 @@ List every member and keep assignments aligned with actual work, pull requests, 
 | alysorreda-bit | Coder; technical focus TBD | Role recorded during onboarding; project contributions to be recorded from PRs/issues |
 | johnapelagio | Coder; technical focus TBD | Role recorded during onboarding; project contributions to be recorded from PRs/issues |
 | brianjeffersonyamamoto25-ship-it | Video/presentation (presenter) | Presenter role recorded during onboarding; video work to be logged as it is completed |
+| GwenBuencamino | Coder; technical focus TBD | Coder role recorded Dec 7, 2026; project contributions to be recorded from PRs/issues |
+| jacobdaradal | Coder; technical focus TBD | Coder role recorded Dec 7, 2026; project contributions to be recorded from PRs/issues |
+| reigncdiaz-afk | Coder; technical focus TBD | Coder role recorded Dec 7, 2026; project contributions to be recorded from PRs/issues |
 
 ## Team follow-up
 
