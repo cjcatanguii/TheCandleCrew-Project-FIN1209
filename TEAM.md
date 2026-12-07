@@ -49,6 +49,7 @@ Roles: frontend, backend, data pipeline, backtesting/analytics, video/presentati
 - [ ] Branch protection set on main
 - [ ] Task board set up
 - [ ] First pull request opened
+ONBOARDING ANSWERS:
 - Team name: fin1209-team-project
 - Project name: fin1209-team-project
 - Repository: https://github.com/cjcatanguii/fin1209-team-project
