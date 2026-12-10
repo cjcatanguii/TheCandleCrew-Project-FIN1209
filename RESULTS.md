@@ -1,5 +1,7 @@
 # Preliminary Backtest Results
 
+> These results are a baseline recorded before the 50-bar EMA trend filter was added. They do not measure the filtered strategy.
+
 ## Test setup
 
 - Run date: 2026-12-09.

@@ -1,5 +1,12 @@
 # TrendLens Strategy
 
+## 50-bar EMA trend filter
+
+- Calculate an exponential moving average with span 50 from 15-minute closing prices.
+- Accept a long setup only when the signal bar closes above the EMA.
+- Accept a short setup only when the signal bar closes below the EMA.
+- The EMA is calculated from current and earlier closes only. Treat this as a hypothesis to evaluate on a chronological holdout; it may reduce trade count and does not guarantee better results.
+
 ## Objective
 
 Evaluate whether a rules-based momentum signal can identify profitable AAPL trades in a historical simulation. The project measures strategy accuracy and simulated results; it does not give financial advice.
