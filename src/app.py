@@ -12,6 +12,52 @@ from backtest import check_exit, COST_BPS_PER_SIDE
 
 
 st.set_page_config(page_title="AAPL Strategy Backtest", layout="wide")
+
+st.markdown(
+    """
+    <style>
+    .stApp {
+        background-color: #F1F5F9;
+        color: #1E293B;
+    }
+    .main .block-container {
+        max-width: 1200px;
+        padding: 2rem 2rem 3rem;
+    }
+    h1, h2, h3, p, label, [data-testid="stMetricLabel"],
+    [data-testid="stMetricValue"] {
+        color: #1E293B;
+    }
+    [data-testid="stCaptionContainer"] {
+        color: #475569;
+    }
+    [data-testid="stMetric"] {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        padding: 1rem 1.1rem;
+        min-height: 104px;
+    }
+    [data-testid="stDataFrame"], [data-testid="stTable"] {
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    [data-testid="stVerticalBlock"] > [data-testid="stVerticalBlockBorderWrapper"] {
+        border-color: #E2E8F0;
+        border-radius: 10px;
+        background-color: #FFFFFF;
+        padding: 1rem 1.2rem;
+    }
+    @media (max-width: 640px) {
+        .main .block-container {
+            padding: 1.25rem 1rem 2rem;
+        }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 st.title("AAPL 15-minute Strategy Backtest")
 st.caption("Educational simulation only. Not financial advice.")
 
@@ -84,7 +130,7 @@ try:
         st.stop()
 
     st.write(
-        f"Loaded {len(bars)} bars, from "
+        f"Loaded {len(bars):,} bars, from "
         f"{bars.index.min()} to {bars.index.max()}."
     )
     st.line_chart(bars["Close"])
@@ -96,28 +142,45 @@ try:
         ("Long results", long_trades),
         ("Short results", short_trades),
     ]:
-        st.subheader(title)
-        if trades.empty:
-            st.write("No completed trades for this side.")
-            continue
+        with st.container(border=True):
+            st.subheader(title)
+            if trades.empty:
+                st.write("No completed trades for this side.")
+                continue
 
-        wins = (trades["outcome"] == "win").sum()
-        losses = (trades["outcome"] == "loss").sum()
-        timeouts = (trades["outcome"] == "timeout").sum()
-        resolved = wins + losses
+            wins = (trades["outcome"] == "win").sum()
+            losses = (trades["outcome"] == "loss").sum()
+            timeouts = (trades["outcome"] == "timeout").sum()
+            resolved = wins + losses
 
-        c1, c2, c3, c4 = st.columns(4)
-        c1.metric("Trades", len(trades))
-        c2.metric("Wins / losses", f"{wins} / {losses}")
-        c3.metric("Timeouts", timeouts)
-        c4.metric(
-            "Resolved win rate",
-            f"{wins / resolved:.1%}" if resolved else "N/A"
-        )
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("Trades", f"{len(trades):,}")
+            c2.metric("Wins / losses", f"{wins:,} / {losses:,}")
+            c3.metric("Timeouts", f"{timeouts:,}")
+            c4.metric(
+                "Resolved win rate",
+                f"{wins / resolved:.1%}" if resolved else "N/A"
+            )
 
-        st.metric("Net simulated P&L after estimated costs",
-                  f"${trades['net_pnl'].sum():.2f}")
-        st.dataframe(trades, use_container_width=True)
+            st.metric("Net simulated P&L after estimated costs",
+                      f"${trades['net_pnl'].sum():,.2f}")
+            display_trades = trades.rename(columns={
+                "signal_time": "Signal time",
+                "outcome": "Outcome",
+                "entry": "Entry price",
+                "exit": "Exit price",
+                "shares": "Shares",
+                "estimated_costs": "Estimated costs",
+                "net_pnl": "Net P&L",
+            })
+            formatted_trades = display_trades.style.format({
+                "Entry price": "${:,.2f}",
+                "Exit price": "${:,.2f}",
+                "Shares": "{:,.0f}",
+                "Estimated costs": "${:,.2f}",
+                "Net P&L": "${:,.2f}",
+            })
+            st.dataframe(formatted_trades, use_container_width=True)
 
 except Exception as error:
     st.error(f"Could not load or process the data: {error}")
