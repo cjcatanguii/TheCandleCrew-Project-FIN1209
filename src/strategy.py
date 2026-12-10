@@ -18,6 +18,9 @@ def build_long_setups(bars, max_risk=100.0):
     low = df["Low"]
     close = df["Close"]
 
+    # Require price to agree with the broader 50-bar trend.
+    trend_ema = close.ewm(span=50, adjust=False).mean()
+
     # MACD (12, 26, 9) on 15-minute closes.
     macd = (
         close.ewm(span=12, adjust=False).mean()
@@ -65,10 +68,12 @@ def build_long_setups(bars, max_risk=100.0):
         (macd > macd_signal)
         & (histogram > histogram.shift(1))
     )
+    bullish_trend = close > trend_ema
 
     valid = (
         support_bounce
         & bullish_macd
+        & bullish_trend
         & (risk > 0)
         & (planned_rr >= 2.0)
         & (shares >= 1)
@@ -81,6 +86,7 @@ def build_long_setups(bars, max_risk=100.0):
     df["macd"] = macd
     df["macd_signal"] = macd_signal
     df["macd_histogram"] = histogram
+    df["trend_ema"] = trend_ema
     df["long_signal"] = valid
     df["entry"] = entry.where(valid)
     df["stop"] = stop.where(valid)
@@ -129,10 +135,12 @@ def build_short_setups(bars, max_risk=100.0):
         (macd < macd_signal)
         & (histogram < histogram.shift(1))
     )
+    bearish_trend = close < df["trend_ema"]
 
     valid = (
         resistance_rejection
         & bearish_macd
+        & bearish_trend
         & (risk > 0)
         & (reward > 0)
         & (planned_rr >= 2.0)
