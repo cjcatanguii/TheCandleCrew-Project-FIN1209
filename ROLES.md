@@ -2,27 +2,28 @@
 
 List every member and their role. See `docs/roles.md` for the suggested role list.
 
-| Member | Role(s) | Main contributions so far |
+| Member | Role(s) | Other roles (if any) |
 |---|---|---|
-|Buencamino|Coder (Program)|Reviewer/Approver|
-|Bustria|Coder (Program) |Reviewer/Approver|
-|Catangui|Coder (Program) |Reviewer/Approver|
-|Daradal|Coder (Program) |Coder/Strategist|
-|Tagumpay|Coder (Program)|Reviewer/Approver|
-|Pelagio|Coder (UI) |~|
-|Reyes|Coder (UI) |~|
-|Sorreda|Coder (UI) |~|
-|Casimo|Coder (UI) |~|
-|Diaz|Coder (UI) |~|
-|Hernandez|Presenters/Editor |~|
-|Fesarillo|Presenters/Editor |~|
-|Yamamoto|Presenters/Editor |~|
+|Buencamino|Backend|PR reviewer/QA|
+|Bustria|Backtesting and analytics|~|
+|Catangui|Backend|PR reviewer/QA|
+|Daradal|Backend|PR reviewer/QA|
+|Tagumpay|Backtesting and analytics|~|
+|Pelagio|Frontend|~|
+|Reyes|Data Pipeline|~|
+|Sorreda|Frontend |~|
+|Casimo|Data Pipeline|~|
+|Diaz|Frontend|~|
+|Fesarillo|Video and presentation|~|
+|Yamamoto|Video and presentation|~|
 
 Update this as the project goes, it should match your commit and pull request history by submission time.
 
 ## Current role assignments
 
-- Program coding: Catangui, Buencamino, Daradal, Bustria, Tagumpay.
-- Frontend and UI design: Pelagio, Reyes, Sorreda, Casimo, Diaz.
-- Video and presentation: Hernandez, Fesarillo, Yamamoto.
-- PR reviewer and QA: Buencamino, Bustria, Catangui, Tagumpay
+- Backend: Buencamino, Catangui, Daradal.
+- Frontend: Pelagio, Sorreda, Diaz.
+- Backtesting and Analytics: Bustria, Tagumpay.
+- Data Pipeline: Reyes, Casimo.
+- Video and presentation: Fesarillo, Yamamoto.
+- PR reviewer and QA: Buencamino, Catangui, Daradal.
